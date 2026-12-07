@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyBook Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef1f2;
+    --paper-raised: #ffffff;
+    --ink: #1b2430;
+    --ink-soft: #4b5866;
+    --ink-faint: #7b8794;
+    --accent: #0e6b5c;
+    --accent-ink: #ffffff;
+    --accent-soft: #dcede8;
+    --accent-soft-border: #b9dcd3;
+    --rule: #d5dbdf;
+    --mono-chip: #e4e9eb;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #10151b;
+      --paper-raised: #171e26;
+      --ink: #e7e9ec;
+      --ink-soft: #a7b0b9;
+      --ink-faint: #6f7982;
+      --accent: #4fcdb0;
+      --accent-ink: #08201a;
+      --accent-soft: #142d27;
+      --accent-soft-border: #1f4038;
+      --rule: #2a333c;
+      --mono-chip: #1c242c;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #10151b;
+    --paper-raised: #171e26;
+    --ink: #e7e9ec;
+    --ink-soft: #a7b0b9;
+    --ink-faint: #6f7982;
+    --accent: #4fcdb0;
+    --accent-ink: #08201a;
+    --accent-soft: #142d27;
+    --accent-soft-border: #1f4038;
+    --rule: #2a333c;
+    --mono-chip: #1c242c;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .sheet {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  .mono {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  /* Masthead */
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .masthead-mark {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+  }
+
+  .masthead-mark .book {
+    color: var(--accent);
+  }
+
+  .masthead-meta {
+    text-align: right;
+    font-size: 0.72rem;
+    color: var(--ink-faint);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  h1.doc-title {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.9rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    text-wrap: balance;
+    margin: 28px 0 6px;
+  }
+
+  .doc-sub {
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+    margin: 0 0 36px;
+  }
+
+  /* At-a-glance callout */
+  .glance {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-soft-border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 44px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 16px;
+  }
+
+  .glance-label {
+    grid-column: 1 / -1;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  .glance-row {
+    display: contents;
+  }
+
+  .glance-row .dot::before {
+    content: "•";
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .glance-row p {
+    margin: 0 0 6px;
+    color: var(--ink);
+    font-size: 0.94rem;
+  }
+
+  /* Table of contents */
+  nav.toc {
+    margin-bottom: 48px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 18px 0;
+  }
+
+  nav.toc ol {
+    columns: 2;
+    column-gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav.toc li {
+    break-inside: avoid;
+    margin-bottom: 9px;
+    font-size: 0.88rem;
+  }
+
+  nav.toc a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    display: flex;
+    gap: 8px;
+  }
+
+  nav.toc a:hover, nav.toc a:focus-visible {
+    color: var(--accent);
+  }
+
+  nav.toc .num {
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--accent);
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  /* Sections */
+  section.entry {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 18px;
+    padding: 28px 0;
+    border-top: 1px solid var(--rule);
+    scroll-margin-top: 20px;
+  }
+
+  section.entry:first-of-type {
+    border-top: none;
+  }
+
+  .entry-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--paper);
+    background: var(--accent);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+  }
+
+  .entry h2 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: 1.18rem;
+    margin: 2px 0 12px;
+    text-wrap: balance;
+  }
+
+  .entry p {
+    margin: 0 0 14px;
+    max-width: 62ch;
+    color: var(--ink);
+  }
+
+  .entry p:last-child { margin-bottom: 0; }
+
+  .entry ul {
+    margin: 0 0 14px;
+    padding-left: 20px;
+    max-width: 62ch;
+  }
+
+  .entry li {
+    margin-bottom: 8px;
+  }
+
+  .entry li b {
+    font-weight: 600;
+  }
+
+  .field-chip {
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.74rem;
+    background: var(--mono-chip);
+    color: var(--ink-soft);
+    padding: 2px 7px;
+    border-radius: 5px;
+    margin: 2px 3px 2px 0;
+  }
+
+  .muted { color: var(--ink-soft); }
+
+  a { color: var(--accent); }
+
+  footer.doc-footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 2px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+  }
+
+  footer.doc-footer a {
+    color: var(--ink-soft);
+  }
+
+  @media (max-width: 560px) {
+    nav.toc ol { columns: 1; }
+    section.entry { grid-template-columns: 1fr; }
+    .entry-num { display: none; }
+    .masthead { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .masthead-meta { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="masthead-mark">My<span class="book">Book</span></div>
+    <div class="masthead-meta mono">Doc&nbsp;01 · Privacy Policy</div>
+  </div>
+
+  <h1 class="doc-title">Privacy Policy</h1>
+  <p class="doc-sub">Effective September 10, 2026 &nbsp;·&nbsp; Published by Brightsoft &nbsp;·&nbsp; Applies to the MyBook Android app</p>
+
+  <div class="glance">
+    <div class="glance-label">At a glance</div>
+    <div class="glance-row"><span class="dot"></span><p>Everything you enter in MyBook is stored <b>only on your device</b> — there is no server, account, or sync.</p></div>
+    <div class="glance-row"><span class="dot"></span><p>We do not collect, view, sell, or share your data. We have no way to access it.</p></div>
+    <div class="glance-row"><span class="dot"></span><p>Purchases are handled entirely by Google Play Billing — we never see your payment details.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <ol>
+      <li><a href="#s1"><span class="num mono">01</span> Introduction</a></li>
+      <li><a href="#s2"><span class="num mono">02</span> Information you enter</a></li>
+      <li><a href="#s3"><span class="num mono">03</span> Where it's stored</a></li>
+      <li><a href="#s4"><span class="num mono">04</span> App lock &amp; biometrics</a></li>
+      <li><a href="#s5"><span class="num mono">05</span> Backups &amp; exports</a></li>
+      <li><a href="#s6"><span class="num mono">06</span> In-app purchases</a></li>
+      <li><a href="#s7"><span class="num mono">07</span> What we don't collect</a></li>
+      <li><a href="#s8"><span class="num mono">08</span> Sharing your data</a></li>
+      <li><a href="#s9"><span class="num mono">09</span> Retention &amp; deletion</a></li>
+      <li><a href="#s10"><span class="num mono">10</span> Children's privacy</a></li>
+      <li><a href="#s11"><span class="num mono">11</span> Changes to this policy</a></li>
+      <li><a href="#s12"><span class="num mono">12</span> Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section class="entry" id="s1">
+    <div class="entry-num">01</div>
+    <div>
+      <h2>Introduction</h2>
+      <p>MyBook ("the app") is a personal organizer for the recurring bills, accounts, and credentials you need to keep track of — subscriptions, loans, insurance policies, passwords, memberships, bank accounts, and credit cards. It is published by Brightsoft ("we", "us", "our").</p>
+      <p>This policy explains what happens to the information you put into MyBook. The short version: it stays on your phone. Nothing about how the app works requires it to go anywhere else, so it doesn't.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s2">
+    <div class="entry-num">02</div>
+    <div>
+      <h2>Information you enter</h2>
+      <p>MyBook is a place for you to record details you choose to keep, organized into seven categories. Depending on which you use, that may include:</p>
+      <p>
+        <span class="field-chip">titles &amp; prices</span>
+        <span class="field-chip">billing dates</span>
+        <span class="field-chip">bank names &amp; account numbers</span>
+        <span class="field-chip">card numbers &amp; CCVs</span>
+        <span class="field-chip">usernames &amp; passwords</span>
+        <span class="field-chip">membership numbers</span>
+        <span class="field-chip">advisor contacts</span>
+        <span class="field-chip">notes</span>
+      </p>
+      <p>This is content <i>you</i> author for your own reference — a digital version of a personal ledger. We consider it yours in the same way a paper notebook's contents are yours; the app is simply where you keep it.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s3">
+    <div class="entry-num">03</div>
+    <div>
+      <h2>Where it's stored</h2>
+      <p>All of the information above is saved in the app's private storage area on your device only. MyBook has no backend server, no database in the cloud, and no account system — there is nothing for it to transmit your entries to, and it doesn't.</p>
+      <p>Uninstalling the app, or clearing its data in your device's app settings, permanently erases everything. We have no copy, so we cannot recover it for you.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s4">
+    <div class="entry-num">04</div>
+    <div>
+      <h2>App lock &amp; biometrics</h2>
+      <p>You can protect access to MyBook with a 6-digit passcode, and, if your device supports it, your fingerprint or face. Biometric matching is performed entirely by your device's operating system — MyBook asks Android "did this match?" and receives only a yes-or-no answer. We never receive, see, or store your fingerprint or face data.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s5">
+    <div class="entry-num">05</div>
+    <div>
+      <h2>Backups &amp; exports</h2>
+      <p>Settings includes an optional Export tool that packages your entries into a file (JSON or CSV) on your device, which you can then save or share however you like — for example, by emailing it to yourself or saving it to your own cloud drive.</p>
+      <p>That sharing step is entirely your decision and happens through your device's own share sheet, not through us. Once you export a file, its handling is governed by wherever you choose to send it, not by this policy.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s6">
+    <div class="entry-num">06</div>
+    <div>
+      <h2>In-app purchases</h2>
+      <p>MyBook offers an optional one-time purchase to remove the free version's entry limit. This purchase is processed entirely by Google Play Billing. We receive confirmation that you own the upgrade; we never receive your card number, billing address, or any other payment detail. Google's handling of that information is covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play privacy policy</a>, not this one.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s7">
+    <div class="entry-num">07</div>
+    <div>
+      <h2>What we don't collect</h2>
+      <p>MyBook contains no advertising SDKs, no analytics or crash-reporting trackers, and no sign-in of any kind. We don't request your name, email, contacts, location, or photos. The app only connects to the internet to talk to Google Play for in-app purchases; your entries are never sent.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s8">
+    <div class="entry-num">08</div>
+    <div>
+      <h2>Sharing your data</h2>
+      <p>We do not sell, rent, or share your entries with anyone, for the simple reason that we never have a copy of them to share. The only party with access to your data is you, on your own device.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s9">
+    <div class="entry-num">09</div>
+    <div>
+      <h2>Retention &amp; deletion</h2>
+      <p>Your entries remain on your device for as long as you keep them there. You can delete any individual entry at any time by swiping it away within the app. Uninstalling MyBook removes all app data immediately and permanently.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s10">
+    <div class="entry-num">10</div>
+    <div>
+      <h2>Children's privacy</h2>
+      <p>MyBook is intended for general audiences managing their own household finances and is not directed at children under 13. We do not knowingly collect information from children, and — as described throughout this policy — we do not collect information from anyone at all.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s11">
+    <div class="entry-num">11</div>
+    <div>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, we'll update the effective date above and post the revised version at this same address. Since the app doesn't collect contact details, we're unable to notify you directly — we'd encourage checking back here occasionally if that matters to you.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s12">
+    <div class="entry-num">12</div>
+    <div>
+      <h2>Contact us</h2>
+      <p>Questions about this policy or the app can be sent to <a href="mailto:support@brightsoft.com.sg">support@brightsoft.com.sg</a>.</p>
+    </div>
+  </section>
+
+  <footer class="doc-footer">
+    <span>MyBook by Brightsoft</span>
+    <span class="mono">v1.0 — 2026-09-10</span>
+  </footer>
+
+</div>
+</body>
+</html>

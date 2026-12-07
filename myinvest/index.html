@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyInvest Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  /* Same layout as MyBook's policy, in MyInvest's blue. */
+  :root {
+    --paper: #f3f4f6;
+    --ink: #1b2430;
+    --ink-soft: #4b5866;
+    --ink-faint: #7b8794;
+    --accent: #2563eb;
+    --accent-soft: #e6eefc;
+    --accent-soft-border: #c3d4f7;
+    --rule: #d5dbdf;
+    --mono-chip: #e4e9eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0b0f17;
+      --ink: #e7e9ec;
+      --ink-soft: #a7b0b9;
+      --ink-faint: #6f7982;
+      --accent: #60a5fa;
+      --accent-soft: #14233d;
+      --accent-soft-border: #22385e;
+      --rule: #2a333c;
+      --mono-chip: #1c242c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0b0f17;
+    --ink: #e7e9ec;
+    --ink-soft: #a7b0b9;
+    --ink-faint: #6f7982;
+    --accent: #60a5fa;
+    --accent-soft: #14233d;
+    --accent-soft-border: #22385e;
+    --rule: #2a333c;
+    --mono-chip: #1c242c;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  .sheet { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+
+  .masthead {
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 24px;
+    padding-bottom: 20px; border-bottom: 2px solid var(--ink); margin-bottom: 8px;
+  }
+  .masthead-mark { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 1.05rem; letter-spacing: 0.02em; }
+  .masthead-mark .brand { color: var(--accent); }
+  .masthead-meta { text-align: right; font-size: 0.72rem; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.08em; }
+
+  h1.doc-title {
+    font-family: 'Lora', Georgia, serif; font-weight: 600;
+    font-size: clamp(1.9rem, 4vw, 2.4rem); line-height: 1.2; text-wrap: balance; margin: 28px 0 6px;
+  }
+  .doc-sub { color: var(--ink-soft); font-size: 0.98rem; margin: 0 0 36px; }
+
+  .glance {
+    background: var(--accent-soft); border: 1px solid var(--accent-soft-border); border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 44px;
+    display: grid; grid-template-columns: auto 1fr; gap: 4px 16px;
+  }
+  .glance-label {
+    grid-column: 1 / -1; font-family: 'IBM Plex Mono', monospace; font-size: 0.68rem;
+    text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); font-weight: 500; margin-bottom: 4px;
+  }
+  .glance-row { display: contents; }
+  .glance-row .dot::before { content: "•"; color: var(--accent); font-weight: 700; }
+  .glance-row p { margin: 0 0 6px; font-size: 0.94rem; }
+
+  nav.toc { margin-bottom: 48px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 18px 0; }
+  nav.toc ol { columns: 2; column-gap: 32px; list-style: none; margin: 0; padding: 0; }
+  nav.toc li { break-inside: avoid; margin-bottom: 9px; font-size: 0.88rem; }
+  nav.toc a { color: var(--ink-soft); text-decoration: none; display: flex; gap: 8px; }
+  nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+  nav.toc .num { font-family: 'IBM Plex Mono', monospace; color: var(--accent); font-size: 0.8rem; flex-shrink: 0; }
+
+  section.entry {
+    display: grid; grid-template-columns: 40px 1fr; gap: 18px;
+    padding: 28px 0; border-top: 1px solid var(--rule); scroll-margin-top: 20px;
+  }
+  section.entry:first-of-type { border-top: none; }
+  .entry-num {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--paper); background: var(--accent);
+    width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 500;
+  }
+  .entry h2 { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 1.18rem; margin: 2px 0 12px; text-wrap: balance; }
+  .entry p { margin: 0 0 14px; max-width: 62ch; }
+  .entry p:last-child { margin-bottom: 0; }
+  .entry ul { margin: 0 0 14px; padding-left: 20px; max-width: 62ch; }
+  .entry li { margin-bottom: 8px; }
+  .entry li b { font-weight: 600; }
+  .field-chip {
+    display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 0.74rem;
+    background: var(--mono-chip); color: var(--ink-soft); padding: 2px 7px; border-radius: 5px; margin: 2px 3px 2px 0;
+  }
+  a { color: var(--accent); }
+
+  footer.doc-footer {
+    margin-top: 56px; padding-top: 20px; border-top: 2px solid var(--ink);
+    display: flex; justify-content: space-between; gap: 16px; font-size: 0.8rem; color: var(--ink-faint);
+  }
+
+  @media (max-width: 560px) {
+    .sheet { padding: 40px 16px 72px; }
+    nav.toc ol { columns: 1; }
+    section.entry { grid-template-columns: 1fr; }
+    .entry-num { display: none; }
+    .masthead { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .masthead-meta { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="masthead">
+    <div class="masthead-mark">My<span class="brand">Invest</span></div>
+    <div class="masthead-meta mono">Privacy Policy</div>
+  </div>
+
+  <h1 class="doc-title">Privacy Policy</h1>
+  <p class="doc-sub">Effective December 7, 2026 &nbsp;·&nbsp; Published by Brightsoft &nbsp;·&nbsp; Applies to the MyInvest Android app</p>
+
+  <div class="glance">
+    <div class="glance-label">At a glance</div>
+    <div class="glance-row"><span class="dot"></span><p>Your investments, transactions and dividends are stored <b>only on your phone</b>. There's no account, sign-in or cloud sync.</p></div>
+    <div class="glance-row"><span class="dot"></span><p>To show prices, the app asks our price server for <b>ticker symbols only</b> (like D05.SI). It never sends how many units you hold, what you paid, or anything that identifies you.</p></div>
+    <div class="glance-row"><span class="dot"></span><p>We don't use ads, analytics or trackers, and we never sell or share your data.</p></div>
+    <div class="glance-row"><span class="dot"></span><p>Payments for MyInvest Pro are handled entirely by Google Play. We never see your payment details.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#s1"><span class="num mono">01</span> Introduction</a></li>
+      <li><a href="#s2"><span class="num mono">02</span> Information you enter</a></li>
+      <li><a href="#s3"><span class="num mono">03</span> Where it's stored</a></li>
+      <li><a href="#s4"><span class="num mono">04</span> Price lookups</a></li>
+      <li><a href="#s5"><span class="num mono">05</span> App lock &amp; biometrics</a></li>
+      <li><a href="#s6"><span class="num mono">06</span> Backups, exports &amp; imports</a></li>
+      <li><a href="#s7"><span class="num mono">07</span> In-app purchases</a></li>
+      <li><a href="#s8"><span class="num mono">08</span> What we don't collect</a></li>
+      <li><a href="#s9"><span class="num mono">09</span> Sharing your data</a></li>
+      <li><a href="#s10"><span class="num mono">10</span> Retention &amp; deletion</a></li>
+      <li><a href="#s11"><span class="num mono">11</span> Children's privacy</a></li>
+      <li><a href="#s12"><span class="num mono">12</span> Changes &amp; contact</a></li>
+    </ol>
+  </nav>
+
+  <section class="entry" id="s1">
+    <div class="entry-num">01</div>
+    <div>
+      <h2>Introduction</h2>
+      <p>MyInvest ("the app") keeps a record of your stocks, ETFs, funds and crypto: what you bought and sold, the dividends you received, and the prices you're watching. It is published by Brightsoft ("we", "us", "our").</p>
+      <p>This policy explains what happens to the information you put into MyInvest. In short, your portfolio stays on your phone. The only thing that leaves it is a request for current prices, which contains ticker symbols and nothing about you.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s2">
+    <div class="entry-num">02</div>
+    <div>
+      <h2>Information you enter</h2>
+      <p>Depending on which features you use, you may record:</p>
+      <p>
+        <span class="field-chip">investments &amp; tickers</span>
+        <span class="field-chip">buy &amp; sell dates</span>
+        <span class="field-chip">units &amp; prices</span>
+        <span class="field-chip">fees</span>
+        <span class="field-chip">dividends</span>
+        <span class="field-chip">account type (e.g. CDP, SRS)</span>
+        <span class="field-chip">target prices</span>
+        <span class="field-chip">notes</span>
+      </p>
+      <p>You don't need to give your name, brokerage account numbers, NRIC or any login details to use the app, and it never asks for them.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s3">
+    <div class="entry-num">03</div>
+    <div>
+      <h2>Where it's stored</h2>
+      <p>Everything above is saved in a database inside the app's private storage on your phone. MyInvest has no user accounts and no cloud copy of your portfolio, so we can't see it.</p>
+      <p>The app also keeps the most recent prices and exchange rates on your phone, so your portfolio still shows values when you're offline.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s4">
+    <div class="entry-num">04</div>
+    <div>
+      <h2>Price lookups</h2>
+      <p>To show current prices, price history and exchange rates, and to search for investments, the app contacts a price server run by Brightsoft on Cloudflare's network. Each request contains only:</p>
+      <ul>
+        <li><b>Ticker symbols</b> (for example D05.SI or BTC-USD) and currency codes (for example USD), or</li>
+        <li><b>The text you type into the investment search</b>, such as "DBS".</li>
+      </ul>
+      <p>Requests do not include how many units you hold, what you paid, your account types, notes, or any identifier for you or your device. Our server fetches the prices from a market data provider and caches them briefly so they can be shared between all users. It does not keep a record of which symbols were requested.</p>
+      <p>As with any internet connection, your phone's IP address is visible to Cloudflare while a request is handled. We don't use it to identify you. Cloudflare's handling of network data is described in the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a>.</p>
+      <p>Investments you add manually, with a price you enter yourself, are never sent to the server.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s5">
+    <div class="entry-num">05</div>
+    <div>
+      <h2>App lock &amp; biometrics</h2>
+      <p>You can protect MyInvest with a 6-digit passcode, stored in your phone's secure storage. If your phone supports it, you can also unlock with your fingerprint or face. Biometric matching is done by Android itself: the app only receives a yes-or-no answer and never receives or stores your fingerprint or face data.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s6">
+    <div class="entry-num">06</div>
+    <div>
+      <h2>Backups, exports &amp; imports</h2>
+      <p>Settings lets you export your data as a backup file or a CSV spreadsheet. The file is handed to your phone's share sheet, and you choose where it goes, for example Google Drive or your own email. Once exported, the file is handled by wherever you send it, not by this policy.</p>
+      <p>When you restore a backup or import a spreadsheet, the app reads the file you pick on your phone. The investment codes in an imported spreadsheet are looked up on the price server to get their prices (section 04); nothing else from the file is sent.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s7">
+    <div class="entry-num">07</div>
+    <div>
+      <h2>In-app purchases</h2>
+      <p>MyInvest offers an optional one-time purchase, MyInvest Pro, which removes the free plan's limit of 5 investments. The purchase is processed entirely by Google Play Billing. The app receives confirmation that you own the upgrade; we never receive your card number, billing address or other payment details. Google's handling of that information is covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s8">
+    <div class="entry-num">08</div>
+    <div>
+      <h2>What we don't collect</h2>
+      <p>MyInvest contains no advertising, no analytics or crash-reporting tools, and no sign-in of any kind. It doesn't ask for your name, email, contacts, location, photos or camera, and it doesn't build a profile of you.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s9">
+    <div class="entry-num">09</div>
+    <div>
+      <h2>Sharing your data</h2>
+      <p>We don't sell, rent or share your portfolio with anyone, because we never have a copy of it. The price requests described in section 04 contain no personal information and are only used to return prices to the app.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s10">
+    <div class="entry-num">10</div>
+    <div>
+      <h2>Retention &amp; deletion</h2>
+      <p>Your data stays on your phone for as long as you keep it. You can delete any transaction, or remove an investment with all its transactions, at any time in the app. Uninstalling MyInvest, or clearing its storage in Android settings, permanently erases everything. We have no copy, so we can't recover it; export a backup first if you may want it later.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s11">
+    <div class="entry-num">11</div>
+    <div>
+      <h2>Children's privacy</h2>
+      <p>MyInvest is meant for adults managing their own investments and is not directed at children under 13. We don't knowingly collect information from children, and as this policy explains, we don't collect personal information from anyone.</p>
+    </div>
+  </section>
+
+  <section class="entry" id="s12">
+    <div class="entry-num">12</div>
+    <div>
+      <h2>Changes &amp; contact</h2>
+      <p>If this policy changes, we'll update the effective date above and post the new version at this address. Because the app doesn't collect contact details, we can't notify you directly.</p>
+      <p>Questions about this policy or the app can be sent to <a href="mailto:support@brightsoft.com.sg">support@brightsoft.com.sg</a>.</p>
+    </div>
+  </section>
+
+  <footer class="doc-footer">
+    <span>MyInvest by Brightsoft</span>
+    <span class="mono">v1.0 · 2026-12-07</span>
+  </footer>
+
+</div>
+</body>
+</html>
